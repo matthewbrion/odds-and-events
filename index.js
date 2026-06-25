@@ -34,4 +34,22 @@ const bankDisplay = () => {
     } return numBank
 } 
 
+const evensDisplay = () => {
+    const evensBank = document.createElement('ul')
+    for (let i = 0; i < evens.length; i++) {
+        let evensNum = document.createElement('li')
+        evensNum.textContent = evens[i]
+        evensBank.appendChild(evensNum)
+    } return evensBank
+} 
+
+const oddsDisplay = () => {
+    const oddsBank = document.createElement('ul')
+    for (let i = 0; i < odds.length; i++) {
+        let oddsNum = document.createElement('li')
+        oddsNum.textContent = odds[i]
+        oddsBank.appendChild(oddsNum)
+    } return oddsBank
+} 
+
 render()
